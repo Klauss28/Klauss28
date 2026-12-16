@@ -20,6 +20,6 @@ My website, with my CV: [klausk-coral.vercel.app](https://klausk-coral.vercel.ap
 - **Data:** SQL, JDBC and ODBC, SQL Server, PostgreSQL, DB2, SQLite
 - **Code and systems:** Python, PowerShell, Bash, Docker, Windows, Linux
 
-I'm studying for an MSc in Computer Science at the Polytechnic University of Tirana.
+I'm studying for an MSc in Computer Science at the University of Vlora "Ismail Qemali".
 
 My Dremio connector fixes are on my work account, [klausk11](https://github.com/klausk11).
