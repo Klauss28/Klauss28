@@ -2,6 +2,8 @@
 
 I work on software escalations at CData Software in Tirana, Albania. I take problems with APIs, sign-in, certificates and databases, reproduce them in a lab, and find the cause in logs, traces and source code.
 
+My website, with my CV: [klausk-coral.vercel.app](https://klausk-coral.vercel.app)
+
 ## Start here
 
 | Project | What it is |
