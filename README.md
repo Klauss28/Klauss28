@@ -11,8 +11,6 @@ I work on software escalations at CData Software in Tirana, Albania. I take prob
 | [YouTube digest](https://github.com/Klauss28/yt-digest) | Turns new videos into a daily summary: watch, skim or skip |
 | [Idea to schema](https://github.com/Klauss28/idea-to-schema) | An n8n pipeline that turns a Telegram message into a concept and a diagram |
 
-I build my projects with AI assistance.
-
 ## What I work with
 
 - **Sign-in and identity:** OAuth 2.0, OpenID Connect, SAML, Microsoft Entra ID
