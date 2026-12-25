@@ -8,7 +8,7 @@ My website, with my CV: [klausk-coral.vercel.app](https://klausk-coral.vercel.ap
 
 | Project | What it is |
 |---|---|
-| [Support engineering case studies](https://github.com/Klauss28/support-engineering-case-studies) | Six real support problems, anonymized and rebuilt as small labs you can run |
+| [Engineering case studies](https://github.com/Klauss28/engineering-case-studies) | Six real engineering problems, anonymized and rebuilt as small labs you can run |
 | [To-Do app](https://github.com/Klauss28/todo-app) | Self-hosted task app: FastAPI, SQLite, OAuth 2.1 sign-in, command line, web app and MCP server |
 | [YouTube digest](https://github.com/Klauss28/yt-digest) | Turns new videos into a daily summary: watch, skim or skip |
 | [Idea to schema](https://github.com/Klauss28/idea-to-schema) | An n8n pipeline that turns a Telegram message into a concept and a diagram |
